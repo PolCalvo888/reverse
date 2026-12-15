@@ -1,2 +1,0 @@
-my personal notes, do NOT commit this
-- ask Bob why the program prints nothing
